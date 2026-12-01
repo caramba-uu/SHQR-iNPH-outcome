@@ -1,0 +1,6 @@
+patient_id,Age at operation,sex_male,asa_class,PREOP_Intermittent_claudication,PREOP_Diabetes,PREOP_Hypertension,PREOP_Heart_disease,PREOP_Stroke,PREOP_Gait_disturbance_Debut,PREOP_Balance_disorder_Debut,PREOP_Incontinence_at_onset_patient_perception,PREOP_Cognitive_disorder_Debut,symptom_duration_years,PREOP_Infusion test,PREOP_Pinpoint_test,PREOP_Tongue_test_longterm,drainage_intermittent,drainage_continuous,preop_inph_scale,PREOP_Gait_disruption_scale,PREOP_Balance_scale,PREOP_Incontinence_before_operation,PREOP_catheter,PREOP_Mini-mental test_model,PREOP_Mini-mental test_fail,PREOP_Ranking_scale,PREOP_Consciousness impairment
+dummy_1,72,1,2,0,0,1,0,0,1,1,1,1,3,1,1,0,0,0,48.5,4,3,3,0,27,0,2,1
+dummy_2,81,0,3,0,1,1,1,1,1,1,0,1,5,0,1,0,0,0,71.0,3,2,2,0,24,0,3,1
+dummy_3,67,1,2,0,0,0,0,0,1,0,1,0,2,1,1,1,1,0,55.2,5,4,4,0,29,0,2,1
+dummy_4,76,1,,0,0,1,0,0,1,1,1,1,,0,1,0,0,0,39.8,6,5,5,1,,0,4,2
+dummy_5,85,0,3,1,1,1,1,0,1,1,1,1,4,1,0,0,0,0,62.4,4,3,6,1,20,0,3,

@@ -1,0 +1,881 @@
+{
+ "VARIABLES": [
+  [
+   "Demographics",
+   "Age",
+   "Age at the shunt operation",
+   [
+    "Age at operation"
+   ],
+   [
+    "range",
+    "Years",
+    0
+   ],
+   null
+  ],
+  [
+   "Demographics",
+   "Sex",
+   "Sex of the patient: 1) Male, 2) Female",
+   [
+    "sex_male"
+   ],
+   [
+    "category"
+   ],
+   null
+  ],
+  [
+   "General health (comorbidity)",
+   "ASA physical status",
+   "Anaesthesiologist's grading of overall health: 1) healthy, 2) mild systemic disease, 3) severe systemic disease, 4) severe systemic disease that is a constant threat to life",
+   [
+    "asa_class",
+    "asa_3_4"
+   ],
+   [
+    "text",
+    "1-4"
+   ],
+   null
+  ],
+  [
+   "General health (comorbidity)",
+   "Hypertension",
+   "High blood pressure",
+   [
+    "PREOP_Hypertension"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "General health (comorbidity)",
+   "Diabetes",
+   "Diabetes mellitus",
+   [
+    "PREOP_Diabetes"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "General health (comorbidity)",
+   "Heart disease",
+   "Heart disease",
+   [
+    "PREOP_Heart_disease"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "General health (comorbidity)",
+   "Previous stroke",
+   "History of stroke",
+   [
+    "PREOP_Stroke"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "General health (comorbidity)",
+   "Intermittent claudication",
+   "Leg pain on walking due to poor blood flow in the legs",
+   [
+    "PREOP_Intermittent_claudication"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Symptom history",
+   "Gait disturbance at onset",
+   "Gait problems were among the first symptoms",
+   [
+    "PREOP_Gait_disturbance_Debut"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Symptom history",
+   "Balance disorder at onset",
+   "Balance problems were among the first symptoms",
+   [
+    "PREOP_Balance_disorder_Debut"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Symptom history",
+   "Incontinence at onset",
+   "Incontinence was among the first symptoms, as perceived by the patient",
+   [
+    "PREOP_Incontinence_at_onset_patient_perception"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Symptom history",
+   "Cognitive disorder at onset",
+   "Memory or thinking problems were among the first symptoms",
+   [
+    "PREOP_Cognitive_disorder_Debut"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Symptom history",
+   "Symptom duration",
+   "Years from the first symptoms to the operation",
+   [
+    "symptom_duration_years"
+   ],
+   [
+    "range",
+    "Years",
+    0
+   ],
+   null
+  ],
+  [
+   "CSF work-up",
+   "CSF infusion test",
+   "Infusion test performed: measures how the fluid system around the brain handles added fluid",
+   [
+    "PREOP_Infusion test"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "CSF work-up",
+   "CSF tap test",
+   "Tap test performed: fluid removed by lumbar puncture, symptoms assessed before and after",
+   [
+    "PREOP_Pinpoint_test"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "CSF work-up",
+   "Extended lumbar drainage",
+   "Fluid drained over several days, symptoms assessed before and after",
+   [
+    "PREOP_Tongue_test_longterm"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "CSF work-up",
+   "Extended drainage type",
+   "How the extended drainage was given: 1) Intermittent: drained at intervals, 2) Continuous: drained without interruption",
+   [
+    "drainage_intermittent",
+    "drainage_continuous"
+   ],
+   [
+    "category"
+   ],
+   null
+  ],
+  [
+   "CSF work-up",
+   "Tap test volume",
+   "Amount of fluid removed in the tap test",
+   [
+    "PREOP_Taptest_volume_ml"
+   ],
+   [
+    "range",
+    "ml",
+    0
+   ],
+   null
+  ],
+  [
+   "iNPH status",
+   "iNPH scale",
+   "Combined score of gait, balance, memory and thinking, and bladder control (gait counts twice)",
+   [
+    "preop_inph_scale"
+   ],
+   [
+    "text",
+    "0 (worst) to 100 (best)"
+   ],
+   null
+  ],
+  [
+   "iNPH status",
+   "Gait rating",
+   "Clinician's rating of walking",
+   [
+    "PREOP_Gait_disruption_scale"
+   ],
+   [
+    "text",
+    "1 (normal) to 8 (unable to walk)"
+   ],
+   null
+  ],
+  [
+   "iNPH status",
+   "Balance rating",
+   "Clinician's rating of balance",
+   [
+    "PREOP_Balance_scale"
+   ],
+   [
+    "text",
+    "1 (best) to 7 (worst)"
+   ],
+   null
+  ],
+  [
+   "iNPH status",
+   "Continence rating",
+   "Rating of bladder control",
+   [
+    "PREOP_Incontinence_before_operation"
+   ],
+   [
+    "text",
+    "1 (normal) to 6 (worst)"
+   ],
+   null
+  ],
+  [
+   "iNPH status",
+   "Urinary catheter",
+   "Patient has a urinary catheter",
+   [
+    "PREOP_catheter"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Cognition",
+   "MMSE",
+   "Mini-Mental State Examination: a short test of memory and thinking",
+   [
+    "PREOP_Mini-mental test_model"
+   ],
+   [
+    "range",
+    "Points,",
+    0,
+    " (higher = better)"
+   ],
+   null
+  ],
+  [
+   "Cognition",
+   "MMSE not completed",
+   "MMSE started but not finished",
+   [
+    "PREOP_Mini-mental test_fail"
+   ],
+   [
+    "yes_no"
+   ],
+   "-"
+  ],
+  [
+   "Disability",
+   "Modified Rankin Scale",
+   "Degree of disability in daily life",
+   [
+    "PREOP_Ranking_scale"
+   ],
+   [
+    "text",
+    "0 (no symptoms) to 5 (severe disability)"
+   ],
+   null
+  ],
+  [
+   "Disability",
+   "Consciousness impairment",
+   "Level of impaired consciousness, registry scale",
+   [
+    "PREOP_Consciousness impairment"
+   ],
+   [
+    "text",
+    "1 to 4"
+   ],
+   null
+  ],
+  [
+   "10 meter walk",
+   "10 m walk time",
+   "Time to walk 10 m",
+   [
+    "PREOP_10_m_walking_s_model"
+   ],
+   [
+    "range",
+    "Seconds",
+    0
+   ],
+   null
+  ],
+  [
+   "10 meter walk",
+   "10 m walk steps",
+   "Number of steps to walk 10 m",
+   [
+    "PREOP_10m_gait_number_of_steps_model"
+   ],
+   [
+    "range",
+    "Steps",
+    0
+   ],
+   null
+  ],
+  [
+   "10 meter walk",
+   "10 m walk not completed",
+   "Walk test started but not finished",
+   [
+    "PREOP_10_m_walking_s_fail"
+   ],
+   [
+    "yes_no"
+   ],
+   "-"
+  ],
+  [
+   "Timed Up and Go (TUG)",
+   "TUG time",
+   "Time to rise from a chair, walk 3 m, turn, walk back and sit down",
+   [
+    "PREOP_TUG_in_number_of_seconds_model"
+   ],
+   [
+    "range",
+    "Seconds",
+    1
+   ],
+   null
+  ],
+  [
+   "Timed Up and Go (TUG)",
+   "TUG steps",
+   "Number of steps in the TUG test",
+   [
+    "PREOP_TUG in number of steps_model"
+   ],
+   [
+    "range",
+    "Steps",
+    0
+   ],
+   null
+  ],
+  [
+   "Timed Up and Go (TUG)",
+   "TUG not completed",
+   "TUG started but not finished",
+   [
+    "PREOP_TUG_in_number_of_seconds_fail"
+   ],
+   [
+    "yes_no"
+   ],
+   "-"
+  ],
+  [
+   "Neuropsychology",
+   "Grooved pegboard",
+   "Time to place small pegs in slotted holes (fine hand movements)",
+   [
+    "PREOP_Grooved_pegboard_s_model"
+   ],
+   [
+    "range",
+    "Seconds",
+    0
+   ],
+   null
+  ],
+  [
+   "Neuropsychology",
+   "Pegboard not completed",
+   "Pegboard test started but not finished",
+   [
+    "PREOP_Grooved_pegboard_s_fail"
+   ],
+   [
+    "yes_no"
+   ],
+   "-"
+  ],
+  [
+   "Neuropsychology",
+   "Word recall",
+   "Number of words remembered (memory)",
+   [
+    "PREOP_Remembered_words_count_model"
+   ],
+   [
+    "range",
+    "Words",
+    0
+   ],
+   null
+  ],
+  [
+   "Neuropsychology",
+   "Word recall not completed",
+   "Word recall started but not finished",
+   [
+    "PREOP_Remembered_words_count_fail"
+   ],
+   [
+    "yes_no"
+   ],
+   "-"
+  ],
+  [
+   "Neuropsychology",
+   "Stroop colour naming",
+   "Time to name colour patches (speed of thinking)",
+   [
+    "PREOP_Stroop_test_name_color_s_model"
+   ],
+   [
+    "range",
+    "Seconds",
+    0
+   ],
+   null
+  ],
+  [
+   "Neuropsychology",
+   "Stroop naming not completed",
+   "Stroop naming started but not finished",
+   [
+    "PREOP_Stroop_test_name_color_s_fail"
+   ],
+   [
+    "yes_no"
+   ],
+   "-"
+  ],
+  [
+   "Neuropsychology",
+   "Stroop interference",
+   "Time to name the ink colour of colour words printed in another colour (attention and control)",
+   [
+    "PREOP_Stroop_test_interference_s_model"
+   ],
+   [
+    "range",
+    "Seconds",
+    0
+   ],
+   null
+  ],
+  [
+   "Neuropsychology",
+   "Stroop interference not completed",
+   "Stroop interference started but not finished",
+   [
+    "PREOP_Stroop_test_interference_s_fail"
+   ],
+   [
+    "yes_no"
+   ],
+   "-"
+  ],
+  [
+   "EQ-5D (quality of life)",
+   "EQ-5D mobility",
+   "Problems with walking about",
+   [
+    "PREOP_EQ5D_Rörlighet"
+   ],
+   [
+    "text",
+    "1 (no problems) to 5 (extreme problems)"
+   ],
+   null
+  ],
+  [
+   "EQ-5D (quality of life)",
+   "EQ-5D self-care",
+   "Problems washing or dressing",
+   [
+    "PREOP_EQ5D_Personal_care"
+   ],
+   [
+    "text",
+    "1 (no problems) to 5 (extreme problems)"
+   ],
+   null
+  ],
+  [
+   "EQ-5D (quality of life)",
+   "EQ-5D usual activities",
+   "Problems with work, study, housework or leisure",
+   [
+    "PREOP_EQ5D_Common_activities"
+   ],
+   [
+    "text",
+    "1 (no problems) to 5 (extreme problems)"
+   ],
+   null
+  ],
+  [
+   "EQ-5D (quality of life)",
+   "EQ-5D pain/discomfort",
+   "Pain or discomfort",
+   [
+    "PREOP_EQ5D_Pain/Discomfort"
+   ],
+   [
+    "text",
+    "1 (none) to 5 (extreme)"
+   ],
+   null
+  ],
+  [
+   "EQ-5D (quality of life)",
+   "EQ-5D anxiety/depression",
+   "Anxiety or depression",
+   [
+    "PREOP_EQ5D_Anxiety/Depression"
+   ],
+   [
+    "text",
+    "1 (none) to 5 (extreme)"
+   ],
+   null
+  ],
+  [
+   "EQ-5D (quality of life)",
+   "EQ VAS",
+   "Patient's rating of their own health today",
+   [
+    "eq5d_vas"
+   ],
+   [
+    "text",
+    "0 (worst) to 100 (best)"
+   ],
+   null
+  ],
+  [
+   "Radiology (CT or MRI)",
+   "Imaging modality",
+   "Type of brain scan: 1) CT: computed tomography, 2) MRI: magnetic resonance imaging",
+   [
+    "imaging_ct",
+    "imaging_mri"
+   ],
+   [
+    "category"
+   ],
+   null
+  ],
+  [
+   "Radiology (CT or MRI)",
+   "Evans index",
+   "Size of the brain's fluid spaces relative to the skull",
+   [
+    "PREOP_Evans_index"
+   ],
+   [
+    "range",
+    "",
+    2
+   ],
+   null
+  ],
+  [
+   "Radiology (CT or MRI)",
+   "Temporal horn width",
+   "Width of the fluid spaces at the side of the brain",
+   [
+    "PREOP_Temporalhorn"
+   ],
+   [
+    "range",
+    "mm",
+    0
+   ],
+   null
+  ],
+  [
+   "Radiology (CT or MRI)",
+   "Callosal angle",
+   "Angle at the top of the brain's fluid spaces; smaller in iNPH",
+   [
+    "PREOP_Callosumvinkeln"
+   ],
+   [
+    "range",
+    "Degrees",
+    0
+   ],
+   null
+  ],
+  [
+   "Radiology (CT or MRI)",
+   "White-matter changes",
+   "Extent of changes in the brain's white matter",
+   [
+    "PREOP_Changes_in_white_substance_WMC"
+   ],
+   [
+    "text",
+    "0 (none) to 3 (extensive)"
+   ],
+   null
+  ],
+  [
+   "Radiology (CT or MRI)",
+   "Infarcts",
+   "Signs of earlier small strokes on the scan",
+   [
+    "PREOP_Infarcts"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Radiology (CT or MRI)",
+   "Enlarged Sylvian fissures",
+   "Enlarged grooves at the sides of the brain",
+   [
+    "PREOP_Fissura_sylvii"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Radiology (CT or MRI)",
+   "Narrow high-convexity sulci",
+   "Narrow grooves at the top of the brain",
+   [
+    "PREOP_Compressed_convexity_furrows/sulci"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Timing",
+   "Examination to surgery",
+   "Days from the pre-operative examination to the operation",
+   [
+    "days_exam_to_op"
+   ],
+   [
+    "range",
+    "Days",
+    0
+   ],
+   null
+  ],
+  [
+   "Timing",
+   "Time to shunt",
+   "Days from the decision to operate to the operation",
+   [
+    "time_to_shunt"
+   ],
+   [
+    "range",
+    "Days",
+    0
+   ],
+   null
+  ],
+  [
+   "Timing",
+   "Referral to surgery",
+   "Days from referral to the operation",
+   [
+    "days_referral_to_op"
+   ],
+   [
+    "range",
+    "Days",
+    0
+   ],
+   null
+  ],
+  [
+   "Surgery",
+   "Year of operation",
+   "Calendar year of the operation",
+   [
+    "operation_year"
+   ],
+   [
+    "range",
+    "",
+    0
+   ],
+   null
+  ],
+  [
+   "Surgery",
+   "Elective operation",
+   "Planned rather than emergency operation",
+   [
+    "Elective operation"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Surgery",
+   "Adjustable valve",
+   "Shunt valve whose setting can be changed after surgery",
+   [
+    "valve_adjustable"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Surgery",
+   "Anti-siphon device",
+   "Device that limits too much drainage when the patient stands up",
+   [
+    "antisiphon"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Surgery",
+   "Peritoneal drainage",
+   "Shunt drains into the abdomen",
+   [
+    "distal_peritoneal"
+   ],
+   [
+    "yes_no"
+   ],
+   null
+  ],
+  [
+   "Surgery",
+   "Ventricular catheter",
+   "Type of tube placed in the brain: 1) Standard: standard silicone tube, 2) Bactiseal: tube with antibiotics, 3) BioGlide: tube with a slippery coating, 4) Ares: tube with antibiotics, 5) Other: other type",
+   [
+    "catheter_standard",
+    "catheter_bactiseal",
+    "catheter_bioglide",
+    "catheter_ares",
+    "catheter_other"
+   ],
+   [
+    "category"
+   ],
+   null
+  ],
+  [
+   "Centre",
+   "Registering centre",
+   "Neurosurgical centre that registered the patient: 1) Stockholm, 2) Uppsala, 3) Linköping, 4) Lund, 5) Gothenburg, 6) Örebro, 7) Östersund, 8) Umeå",
+   [
+    "center_stockholm_ks",
+    "center_uppsala",
+    "center_linkoping",
+    "center_lund",
+    "center_gothenburg_sahlgrenska",
+    "center_orebro",
+    "center_ostersund",
+    "center_umea"
+   ],
+   [
+    "category"
+   ],
+   "-"
+  ]
+ ],
+ "FEATURE_NAMES": {
+  "Age at operation": "Age",
+  "sex_male": "Male sex",
+  "asa_3_4": "ASA physical status 3-4",
+  "asa_class": "ASA physical status",
+  "PREOP_Hypertension": "Hypertension",
+  "PREOP_Diabetes": "Diabetes",
+  "PREOP_Heart_disease": "Heart disease",
+  "PREOP_Stroke": "Previous stroke",
+  "PREOP_Intermittent_claudication": "Intermittent claudication",
+  "PREOP_Gait_disturbance_Debut": "Gait disturbance at onset",
+  "PREOP_Balance_disorder_Debut": "Balance disorder at onset",
+  "PREOP_Incontinence_at_onset_patient_perception": "Incontinence at onset",
+  "PREOP_Cognitive_disorder_Debut": "Cognitive disorder at onset",
+  "symptom_duration_years": "Symptom duration",
+  "PREOP_Infusion test": "CSF infusion test performed",
+  "PREOP_Pinpoint_test": "CSF tap test performed",
+  "PREOP_Tongue_test_longterm": "Extended lumbar drainage performed",
+  "drainage_intermittent": "Drainage: intermittent",
+  "drainage_continuous": "Drainage: continuous",
+  "preop_inph_scale": "iNPH scale",
+  "PREOP_Gait_disruption_scale": "Gait rating",
+  "PREOP_Balance_scale": "Balance rating",
+  "PREOP_Incontinence_before_operation": "Continence rating",
+  "PREOP_catheter": "Urinary catheter",
+  "PREOP_Mini-mental test_model": "MMSE",
+  "PREOP_Mini-mental test_fail": "MMSE not completed",
+  "PREOP_Ranking_scale": "Modified Rankin Scale",
+  "PREOP_Consciousness impairment": "Consciousness impairment"
+ }
+}

@@ -1,0 +1,23 @@
+[workspace]
+authors = ["Akshai"]
+channels = ["conda-forge"]
+name = "project_inph"
+platforms = ["win-64", "osx-arm64", "osx-64", "linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.11.*"
+jupyter = ">=1.1.1,<2"
+ipykernel = ">=7.4.0,<8"
+
+[pypi-dependencies]
+numpy = "*"
+pandas = "*"
+scipy = "*"
+scikit-learn = "*"
+matplotlib = "*"
+seaborn = "*"      # needed by plot_utils (conformal-eval)
+openpyxl = ">=3.1.5, <4"
+nonconformist = "*"
